@@ -1,0 +1,910 @@
+image,sender_id,label,kids
+4285fab0-751a-4b74-8e9b-43af05deee22,124,Not sure,False
+00627a3f-0477-401c-95eb-92642cbe078d,94,Not sure,False
+3b86d877-2b9e-4c8b-a6a2-1d87513309d0,189,Shoes,False
+bf78527f-0734-44fd-a968-f6c32c12d61e,175,Shoes,False
+61bbb3a2-2ee0-47bd-b3f9-2675b3076302,293,Shoes,False
+08215318-faff-4037-bee9-5bceb0af7747,29,Shoes,False
+8659edca-30a6-4cd2-b2f0-8c9358f2a785,150,Other,False
+71c85a46-6bf9-4929-a141-386d07bbe139,216,Other,True
+c327ee2e-ec85-4e50-8f8b-c0953fd0f394,268,Not sure,False
+a3e5af58-cc70-48b8-85f7-cd160ba95968,294,Shoes,False
+30feae84-c7b1-4e72-8b42-0f7736d42cd5,224,Shoes,False
+ede278ac-9b59-4d21-b456-ec35d9cc0300,252,Not sure,False
+a283e901-d8da-4be1-91ae-2a3c94de48a2,167,Hat,False
+30b6fd9b-d172-4d5d-a1c1-c36d23f769dd,137,Shoes,False
+d7c86d5d-0d38-4b69-8bc9-853784feca22,219,Not sure,False
+49d3b29c-54b9-4cae-b918-504cf24ce128,214,Shoes,False
+d748ed88-9bf7-402e-98a9-7a4c65582e48,150,Shoes,False
+54e4e91f-b255-4e2d-906f-c482432a7048,288,Hat,True
+b7935371-743f-4ad4-9a48-fdb9d0bca9e4,0,Shoes,False
+877fb774-0a69-499a-9358-20143c80b456,78,Not sure,False
+34860e8b-0c9e-464d-848f-a4e834157edd,51,Not sure,False
+7dc1ee94-a507-4160-96d4-276364e31c3c,150,Shoes,False
+b6899eaa-fe32-4547-9217-05bbcb09c217,154,Hat,False
+598fb3d5-2ffc-44f1-af7a-1346edafc364,149,Shoes,False
+4dc09b5c-9009-4e75-8432-150b0fab4aac,141,Shoes,False
+51c73057-ed52-4bf3-afa8-34a015301565,78,Shoes,False
+e2dfcb33-19ba-4c82-998b-66f125086e63,232,Shoes,False
+7e72662d-d284-4e75-800e-051cf95f4750,270,Skip,False
+08b939da-2a7f-46a3-8126-194e09432c3f,199,Hat,True
+01c5cb43-4ce1-4d08-8b71-c0a20ba94a63,292,Shoes,False
+2d6afa47-fd6f-4b2b-9e51-010280547753,187,Hat,False
+c1b10b89-bf74-458d-b924-a74b897a43b4,72,Not sure,False
+4cb4760c-7685-4aa7-9338-6ffbc011f353,245,Shoes,False
+708af227-43ba-4e2b-b35b-652a13cd1c77,33,Hat,False
+9e56c5f9-9aa9-44f8-9976-653bcf4369cf,216,Other,True
+d8a2cddf-3308-457e-b0fe-c3230dc708d0,178,Other,True
+a9db59ad-5a9c-4c5d-9a5a-a8aed629cc23,201,Hat,False
+5ccdfc4b-c547-43ac-933e-406fbdff8efb,66,Not sure,False
+f99fbb9c-6f57-49f6-a994-5506eb654c16,270,Skip,False
+fd03284a-8027-42af-b8ee-7e14e41ace9b,230,Shoes,True
+01f52917-7e92-4c47-8979-1ab9a41c96a8,224,Shoes,True
+d30de8fc-5550-4c34-8c44-57051407352b,224,Shoes,True
+66807c84-da44-4af2-b9be-3848a52a7073,201,Hat,False
+f744c13f-1b8f-44ef-a45c-4b8e65771901,245,Shoes,False
+ae2a9947-7009-40ab-b7ad-0434e73eb2f3,77,Shoes,False
+26fca408-4412-466b-972a-3a160051534a,215,Hat,False
+76649754-ab0b-44ef-a9b6-8f42f7e91047,168,Shoes,False
+8b6de4c0-3f40-476d-bad4-a4ee3275176e,168,Shoes,False
+c575d614-707d-47f6-80b2-ecfe64ea9053,162,Shoes,False
+b1299dd2-18e7-4d59-a7dc-f6eb14686572,0,Shoes,False
+70731fd8-417c-4d20-94c5-56cf17a7178e,5,Hat,False
+49e8dc64-a109-494f-8ad8-656d074f359d,252,Other,True
+7f3e1f42-5068-4fde-9355-f27c25423bb8,153,Shoes,False
+7cd2e634-94bf-43f8-a95b-a840e7f79bf1,154,Hat,False
+db5aab31-c7a7-4459-9751-028dfafc9cb9,293,Shoes,False
+5846855b-5c89-430c-ba57-d1bed5cec856,232,Shoes,False
+ad0352de-3584-4ed7-8e80-083908297db8,42,Shoes,False
+d53159b1-2e6b-409b-9470-a901bd593dcb,214,Shoes,False
+014b2a1b-c5a0-469b-b115-bc02b2001db5,154,Hat,False
+14d9f39c-48f5-4da6-bea4-b9f8b94633ed,138,Hat,False
+33a07241-01ee-4e64-97f6-e0cc65ae4f5c,292,Shoes,False
+2b3113c3-d37d-47f5-a784-20fb12228365,201,Hat,True
+19b8f13e-9f17-4fcc-a4cd-7496672b1675,215,Hat,False
+a9c5f50d-abad-46f0-9bc1-4cef08015143,274,Hat,False
+34c94dfc-1234-42f7-8f34-5ded0f654860,290,Shoes,False
+8b18a8a2-55be-4e5e-938b-699ad7d34fad,216,Other,True
+d63ca9f3-8e9e-4f12-b81a-4356dc73f6b7,131,Not sure,False
+927451d0-6fc4-4d19-b09f-2a30fe0e3628,232,Shoes,False
+fbdddc68-0c17-47fb-a6a4-28f9564f44fb,65,Shoes,False
+324b3d8f-3a20-4668-b58b-b4083ed1039a,292,Hat,False
+0a5d2669-3f7f-4350-9f1b-42204b0a9706,214,Shoes,True
+923f1fdc-6da8-4a21-8839-1cc658d36362,369,Other,True
+73ac436f-d222-491e-8603-70bf6f1f6ad9,154,Hat,False
+208fc4d7-7eeb-497e-81fd-217da9d5f384,55,Not sure,False
+eb1677ad-53da-4b3f-bced-e5c01a7e64bf,150,Shoes,False
+22d0ec9a-ff45-4c64-8f2f-76ca9f1ad164,232,Shoes,False
+cf846233-591b-43e6-865c-0365caa69aa5,289,Shoes,False
+c3aff407-9443-4b64-a13e-c1c33288700e,218,Other,True
+269f9b46-a6b1-4374-9ad4-ea9a74ba80a5,150,Not sure,False
+24fcfe3e-4ea1-481e-9f39-37a2edcb2c99,285,Hat,False
+127708b5-72ad-4793-9512-3d33427459bb,82,Hat,False
+5195e000-d919-4ebb-81b8-1e646224d231,167,Shoes,False
+a0b289ae-458d-434d-8814-32a7699f62e3,171,Hat,False
+6b4a74be-85bf-4955-8b26-c170e3c0e182,292,Not sure,False
+d9218439-14f1-46fa-8c35-f17f112b08fe,348,Shoes,False
+755595ad-51a0-419f-b132-b412c2523ae4,154,Hat,False
+c44f5dcc-4acb-44a7-b768-249cca460171,216,Not sure,True
+9b3b255d-4c33-4164-b0bf-44f24331bf99,348,Not sure,False
+b6787ea7-4419-484d-b335-22584c375c8a,92,Not sure,False
+be7311c6-84f7-4e59-b0f4-3a94f6ced3f3,201,Hat,False
+a8f612a6-a966-451b-9dd3-364a4b200dc1,187,Hat,False
+c224d361-b064-41e3-9c21-45335e840a6f,72,Shoes,False
+69ecd6f7-e2f0-4ae5-9608-7feeb35f932b,139,Hat,False
+1e3ce182-d152-4476-8b6c-be3be197debf,294,Shoes,False
+f1c6bbbc-08e4-43cd-a361-0029750681b7,174,Not sure,False
+f4388832-89f6-4bac-a8e9-be46f2e62aa5,142,Not sure,False
+ec181752-e6f4-4e5d-a490-6c63d7c73533,65,Other,False
+7bb0226b-f068-4b46-9e40-1e5110319fcd,305,Shoes,False
+2c3533f9-2998-4c22-aa81-d0e519cc6669,154,Hat,False
+38812460-06ed-4c16-9b1a-ca5cde602611,167,Other,False
+0a904aee-7ee6-41db-bb7f-97e991c6a994,312,Not sure,True
+e3c2ae0c-6ca2-49a9-9bb4-e2e9346828b0,154,Hat,False
+c72f789c-ccc0-4d12-9b23-8e17f68fd224,150,Shoes,False
+6d1713cc-658a-4085-a74f-da73a0fa87a8,124,Not sure,False
+f4b03f97-5700-41cc-9479-35384ab60a2a,154,Hat,False
+ca3b6229-6612-4a34-8df7-8081bea80af0,169,Hat,False
+f22c776b-752d-48a5-a4bd-974c10ca61d9,3,Other,False
+fa5fe172-a5b0-465a-bf25-7e22e7af43cf,232,Shoes,False
+873dcb7d-34db-488c-b29e-1bbf78102a23,150,Shoes,False
+5d127258-049e-41c0-944f-2bcba5e4a564,244,Hat,False
+838d67d6-64e7-4c9d-8673-7481bb5cefaa,266,Not sure,False
+f593d176-6799-4ae4-8d9e-19256cbcec7d,201,Hat,True
+48fb5ab3-cf95-4fe9-af1e-2c8e2cdf1cd5,315,Other,False
+bf583ce5-a849-44b8-afe9-59ab221d9d27,131,Shoes,False
+05fe86e8-d7ac-4672-8ebb-fa1181a941bd,150,Other,False
+56ad54f5-5dee-4816-8132-dfdf1c2bb587,199,Hat,True
+7260d25c-a1ca-4b3f-a6d5-d9e8b3a69d34,122,Hat,True
+60c3fddc-9591-4fea-8c47-7473e32cf5ff,344,Other,False
+e871c8b7-723e-47c3-9714-b6821269ff2a,200,Hat,False
+c1480bd3-e7cb-421e-a58b-1b3cb7e4ff27,122,Shoes,False
+778b036d-be9c-4ff0-8db0-29f3cf24c579,84,Shoes,False
+d028580f-9a98-4fb5-a6c9-5dc362ad3f09,336,Skip,False
+cb5922ee-829e-4356-aaf5-3233cf1b948a,116,Other,False
+75912d0d-f9b5-450d-9260-87f192a06731,153,Shoes,False
+7b9bdb6d-e380-4f48-9bc0-e3233a556849,154,Hat,False
+f353e724-4929-4b6b-b0f6-fff7097905c6,154,Hat,False
+523ba963-d904-425e-987c-4972f2800a5c,33,Shoes,False
+8247898d-89e9-4b4d-aacf-637d45dbb20c,43,Not sure,False
+7ed099ea-7a28-4b95-97a5-aac86e19cdbd,154,Hat,False
+fb0e4090-f7e7-424a-aa85-44daffcea9a1,364,Shoes,False
+abea332f-bcad-413b-9d82-9e3f4bc22ffa,77,Shoes,False
+3ebf66af-1f51-4e17-ba48-6e256d1595e5,141,Shoes,False
+7d0a2ea3-e1ef-40d7-9d37-542778df3340,201,Shoes,False
+4cc0a79e-aa26-4afc-aabc-5612f8515bf8,102,Not sure,False
+86a3f65f-8c08-48b6-a783-0e38ffa006ef,138,Hat,False
+f72d9ae5-b2b7-4c2e-83c0-d7e1d6cf3404,178,Other,True
+37eabe0d-4afe-433c-9b55-36120c0ef1d8,224,Shoes,True
+3710ba97-040e-4bdf-8cb4-db43a0df2794,153,Not sure,False
+484ac9ae-b44b-4219-a58f-3911481c2e9d,171,Shoes,True
+c96187e8-185a-48ce-aacb-29c41230dbb0,171,Shoes,False
+6829991a-d8ef-49b6-a603-77059fe9f829,29,Shoes,False
+2661fbc6-65e8-47c0-b0bd-a8788ee91d90,153,Not sure,False
+971dd8f5-957e-4553-83d4-f72b0c17560c,224,Shoes,True
+e079d3a7-8799-4129-a852-8f188afa7af1,4,Other,True
+e58c2375-a9cb-4226-b6a3-54126cad0451,167,Hat,False
+1d0129a1-f29a-4a3f-b103-f651176183eb,132,Skip,False
+3dbf757d-e18b-46b9-a136-2f044a99564e,367,Hat,True
+9f922e1a-0627-489b-9e0f-f8dd3fb520c9,292,Shoes,False
+240bafc9-4c27-4d14-975a-4efe38c26cc8,103,Shoes,False
+d9cf6f6d-820e-4ec9-a5ad-4be0e2df3976,294,Shoes,False
+7ea50cd7-4993-49ff-9c9e-97632b2e92f5,288,Shoes,True
+8e9a0079-75b0-4c3f-871e-b337b3217543,150,Shoes,False
+60558d21-d86d-4d36-9f5d-8da9d9b35f43,305,Other,True
+87494101-57aa-4ef2-80d5-58d390ec72db,201,Hat,False
+d6c3190d-7c5f-4ac1-bffd-b5f26cabe3a1,150,Shoes,False
+22be984f-afa6-45a1-8895-a60e045f3382,167,Shoes,False
+273d3624-ae60-4678-afd2-05bab12dcf96,162,Other,False
+0fd66046-0879-42ab-be2e-a919c8a82aab,169,Shoes,False
+d03275bf-bd54-4319-b036-31d7c697eed4,0,Shoes,False
+e2dd7cf5-e947-4f6f-b8c1-5014322954b7,285,Shoes,False
+f207a364-bb40-42cd-a764-a2b9896705df,190,Hat,False
+3ddf90e9-73ff-4abf-ac1d-b7480f584a77,0,Shoes,False
+edd3ea28-cfe9-4100-9283-d5781d1d5d52,245,Shoes,False
+10d807a5-fdbd-4b90-a70d-8e58c4d981d3,92,Shoes,False
+e3b615cd-c024-41b3-b9fa-5040a23b2572,294,Shoes,False
+d0ff6257-879e-4122-b31a-4a40701f05e9,3,Not sure,False
+24535295-abe3-4613-91f6-a7fe87954662,274,Shoes,False
+5923677d-f3c1-461a-9e77-73858ad2dcbe,60,Shoes,False
+047bf1cf-28e2-45e2-a96b-cc3def23f030,121,Hat,False
+5ee53ada-dcce-4c0a-ba69-d0e8881985e3,274,Hat,False
+41ead3d3-9d88-435e-8e6d-2c283fac7e91,66,Not sure,False
+3767d95e-6a9d-4757-a877-7f9b00427dd4,216,Other,True
+693d3b0f-bec6-425f-a938-eca4633b109a,274,Other,True
+a169ffe0-6b00-4759-916e-dc43b8deff6a,163,Not sure,False
+d5d97d74-2585-4c91-9b00-214ccc2a8954,51,Not sure,False
+51bce2fd-e68c-4078-b263-fd731088eda2,82,Hat,True
+9a2bc070-61ae-4d54-ba1d-0694b7267a9a,166,Hat,True
+27390c2e-26f3-4356-969f-842eede25605,199,Other,True
+e4426e67-a4b0-430f-81cb-3ea2c8544027,164,Shoes,False
+784d67d4-b95e-4abb-baf7-8024f18dc3c8,26,Skip,False
+70ebbf0b-09eb-4471-ad3f-cb458480c85c,216,Other,True
+206b6566-5e0d-4a73-8117-7f55124f1a95,78,Shoes,False
+047ea75e-1f1d-46a0-bcbc-5210dc465eb3,154,Hat,False
+ab70eea8-6103-4dbc-a135-8085d222f03a,0,Shoes,False
+aecb0922-f01f-4d2b-abf2-cbabfbed2fe4,209,Not sure,False
+70a61a27-9d6b-449a-b4b0-826da05ce2a7,186,Hat,False
+9b68ea5b-6589-4468-bad4-231cf47a60ae,72,Shoes,False
+00342aff-ba69-4cf2-ae62-e00680e9547a,142,Not sure,False
+f12c0f99-a95a-4213-b110-cf8c5fd2cf6c,226,Shoes,True
+ebec0503-47a1-44c8-be3d-2f37c4b27dd4,312,Not sure,False
+84bd1cbf-63ea-49c6-83c9-2a2e3565143f,232,Not sure,False
+d0a29706-9357-43c5-9d1d-4b302274c2a4,139,Hat,False
+fc05b015-b14e-420c-bdd0-1ce171fb143a,201,Not sure,True
+6bf2943b-8632-4133-8072-2f5106d09aa9,285,Hat,False
+552bd3bb-0917-49d0-8c89-df06d1d6dcba,293,Shoes,False
+34d16caf-fa57-48f2-8859-b85b41231565,312,Other,True
+ac07a0bf-533e-4e22-9b8d-35cec894b207,331,Shoes,False
+9e27ae62-9bdc-497c-b8cb-745252b6c232,274,Shoes,False
+ab8b393f-f1e4-4d80-8d36-b213efa3b897,368,Hat,False
+297e090a-e59e-4829-8c35-3716e10f894b,241,Not sure,False
+e88469bd-8531-4095-a005-4e7b105693a1,201,Not sure,False
+2c923fb1-4bee-41dc-b393-973cd1a03bbf,166,Hat,False
+6a09b559-bca5-444f-b433-e3aff6197b5c,250,Hat,False
+de28ba6c-c772-4442-98d5-4a80b86f5f53,203,Other,False
+8e34ebaa-6919-46f3-84e0-98800a00f524,201,Shoes,False
+38bec7b5-9585-4cee-acb9-dcbb09d0b118,150,Shoes,False
+8a123238-58ae-43bc-91ef-63c2a34df63f,35,Hat,False
+05ade8c4-acd4-4f70-9bb6-91147949cf6f,218,Other,True
+1febd681-151b-4c8c-baff-ddc52d16c6c0,274,Hat,False
+c9adb406-d68e-413a-b182-e9c0f0570388,315,Shoes,False
+22c96e26-25e3-4c08-916e-fe756b1b558c,72,Shoes,False
+7be69850-c705-4e3f-b815-a3940a0a619d,51,Hat,False
+e15db3d5-25ff-42d2-bde0-6c9547bfff6b,199,Hat,False
+7b400ce0-c065-4051-9b40-ce5c39dddc9d,294,Shoes,False
+9e1e3bc4-12f1-43b3-a101-d40136657b7f,216,Other,False
+e6ebe9c6-ad91-4177-8ab4-9d3647cf6a4a,201,Hat,False
+3a5f03b9-9afb-4fd4-bc3e-2eb56f83801d,51,Shoes,False
+fe177283-e19e-479e-a495-fdd3a477bd4a,293,Shoes,False
+9ff58614-1b66-417d-9fd5-cd929425d03b,151,Shoes,False
+0a30baec-1938-47c5-b495-68a51701b43d,0,Shoes,False
+41302a0b-5faf-48a9-9b40-33885d28a7a6,370,Shoes,False
+7cc3f820-9493-4551-b72a-569328df90e5,65,Not sure,False
+0e6871ee-7246-48ad-a356-a7fdde9878d2,245,Shoes,False
+e1cf3d17-966e-4931-be35-dc4bc451db4b,255,Not sure,False
+a47cd387-993a-4e23-b8a8-259d036cf37b,167,Hat,False
+8e3553a1-859e-4e56-a7b5-154a0b1c2c57,65,Shoes,False
+9e34dcba-cc6a-41f1-8b8e-c3b512456a11,190,Not sure,False
+bd483b02-b604-4422-b474-d2c03cb2202f,150,Shoes,False
+0759a96b-4ad7-4340-a690-20606933c52b,252,Other,False
+7a8a13c4-327e-45a4-94d9-6366d4cdf4c2,369,Other,False
+155d5839-a70a-4a94-a1b2-4d68d59b13ab,202,Other,False
+6d36bed9-c236-4bc0-81af-99bc657419bc,33,Shoes,False
+ceb6ea8b-5289-4305-a52b-b4b44d3beeb9,186,Hat,False
+bb784ba1-b4d8-4a0b-a72a-a20d2c8bbef6,293,Hat,False
+744d66e4-d0cd-4422-9ab5-50f4db15eb7d,131,Shoes,False
+50f6bd8d-cf7a-4cb7-a1e8-190618947ef4,72,Shoes,False
+6f12f05e-3f9a-4426-9070-4978a4d10a94,218,Other,True
+68477f32-78c7-4280-a75c-d43c9c952176,307,Shoes,False
+10ca393d-6342-462d-9536-58873a767049,294,Shoes,False
+a28a7997-95cb-4e05-907d-bb7a5c35c7f9,285,Shoes,False
+78b155de-4383-4ebd-8eaa-942ef366a6a9,214,Shoes,False
+94484af7-4127-488e-8460-0868d3b838a5,137,Shoes,False
+04fa06fb-d71a-4293-9804-fe799375a682,150,Shoes,False
+d689b01b-8d53-40d3-85bd-074805eea444,232,Not sure,False
+1ece3817-f6ca-46a2-b514-f2d3de572399,226,Shoes,False
+c246ac1a-8bd7-4c22-a1a4-e141a239ef8d,292,Hat,False
+50cf0bbc-5a25-4df9-94fe-3323d2b61bff,188,Hat,False
+4cf8f135-48d4-49e9-9bd6-1c00759b9d3b,30,Shoes,False
+78c51dc2-9140-445c-b7aa-3a3d0234100c,143,Shoes,False
+dc0d9ba1-165e-46d8-bdb1-fba1d753ead8,349,Shoes,False
+1db2dc7b-cca1-4735-9cc6-0658d7dba3fd,224,Shoes,True
+39d92542-ffcb-4b3b-896f-d158eccf8172,153,Shoes,False
+de127ace-68f3-4ef1-beff-f46f89a0a9f4,294,Shoes,False
+eb9759ae-a502-438c-b302-3c26761fe921,75,Hat,False
+7b4ca4a5-fd04-4a96-9f40-1a982ff6cb8b,186,Hat,False
+e92b0f2e-dbe8-4d22-a26c-8d81640b739b,69,Shoes,False
+560259b7-b345-4801-aea0-ec6d0049c9e1,59,Not sure,False
+8ce65001-4242-4297-a7e7-69336e7087fb,188,Skip,True
+1aac00cd-b42a-40f1-a82a-dcc44a0879d4,219,Hat,False
+6cb6102f-cf2a-4b60-8b44-97e8b8e1e4f2,293,Shoes,False
+45a08ae9-3f8f-4303-a050-7bb171fbac19,214,Shoes,False
+76acd48d-65c7-43db-8de2-925297e0b66d,78,Shoes,False
+597893dc-e9d6-4e1c-a060-b39569ad10a4,270,Skip,False
+a2b1af1e-dc4a-4e74-b7ae-3290dbe564d9,139,Hat,False
+0bacb2c4-3d90-4835-b23e-aa7c2284d1bc,210,Shoes,False
+d4edcaa4-76d9-4483-a32f-22882d8dc3e3,217,Not sure,False
+ea4afd28-2e6b-41c8-9d10-6bce862a482c,202,Shoes,False
+a13897f4-75a7-491b-a813-4cb7472358a7,305,Skip,False
+eb16379f-ffd2-47ce-8530-fcca25cdc5cf,224,Shoes,True
+f641074b-fafd-4083-8342-f118dbe3aef0,102,Not sure,False
+e787428b-ff3b-4018-8fbd-bff485db291d,168,Shoes,False
+6cc3d16a-545e-49a0-922d-dbe014dac610,33,Hat,False
+683eb8b1-3908-496b-bcb6-62d66af2bfa7,242,Not sure,False
+240f72f6-d5c3-4e64-9d59-179db8a37569,294,Shoes,False
+87a3d476-07dc-4ff7-af59-ec1240f95b62,153,Shoes,False
+e7de4ea3-b985-41ce-8fd1-512b4bdefbd4,365,Hat,False
+261b36f3-5c90-4d89-93d2-0d20a7782287,224,Shoes,False
+a2269708-5c90-4c6c-8f1a-f75d99280f5a,304,Hat,False
+29e0414f-80ca-432c-a9c0-3427298c245a,154,Hat,False
+2dfbea36-6802-473c-b948-60a1e6181534,51,Shoes,False
+f56febf3-452e-4eb2-a514-4b18f950c807,168,Shoes,False
+43a84e08-d66a-4ebf-a557-f9e00d0b89c5,224,Shoes,False
+65033884-8747-4857-967e-af03bd61c6d5,356,Hat,False
+f293d496-264b-44d6-847f-badabccc8e76,362,Other,False
+471a5dba-b2d6-40ef-9856-37c83ac15ad2,201,Hat,False
+e3f2266a-49db-412e-99ab-a57cb0b226e7,226,Shoes,False
+c287c715-21bb-420c-ad4d-128d2dd3078d,33,Shoes,False
+6048d80e-6197-4274-a326-f42812586e9b,226,Shoes,False
+8f809fea-1f7d-4695-be36-a061bd77c170,154,Hat,False
+765235f1-0e47-436f-8d09-665463c8c6ca,167,Shoes,False
+ade4c3c3-86ce-4187-b601-989279c0592d,245,Shoes,False
+f8a7abd7-f479-40d0-ab45-fcdaef82e1c5,250,Shoes,False
+4afd4480-98bf-42df-9104-6c7fc2f5950d,158,Not sure,False
+d7c07f9f-8362-4abc-92aa-193221a7db5b,285,Hat,False
+35707ebd-0264-4bbf-b5f2-a33c5c4bff4d,366,Shoes,False
+578688ef-feb7-4890-a256-950e01d6d45e,51,Shoes,False
+e0b088bd-41de-4b38-b6e8-c2d3b2bbc53c,349,Shoes,False
+98daa3f5-8a8b-43ad-b7df-b7f63dfb7c04,17,Hat,False
+ff5b1764-1272-41bf-a324-98f1b9f13fae,0,Shoes,False
+62309a10-d8ff-4f5c-bfb5-85ed0c2682dc,294,Shoes,False
+f72b6737-47de-4b8f-a1f0-a874d3d591b6,294,Shoes,False
+32662cf1-4440-459c-b55c-0ba39b71f768,51,Shoes,False
+ca045c6f-5bb5-4e8f-ae75-b177c01e6137,162,Shoes,False
+6b4278ed-f15b-4989-ac9e-0dbf4361d6e0,131,Shoes,False
+56a45826-246b-4a6d-9a5e-60772500cbb8,305,Shoes,False
+2362285c-34bf-47bc-a40f-4f324b85f72d,224,Shoes,True
+7bfaa9c2-d467-4627-9ff4-233075aa65d4,154,Hat,False
+fb9e862c-8c64-4f23-b1e9-e734ec797436,293,Shoes,False
+a5cc0291-7315-4d43-8c30-0a98b68013e6,138,Not sure,False
+af1d0eb2-09ab-4207-b800-cf1126ec031e,214,Shoes,True
+229c99a7-2bed-4013-ac54-fbf668a3f7b0,270,Skip,False
+d4e28f4e-4575-4183-86fd-4c71105bd426,169,Shoes,False
+51c9d43b-439e-4846-882f-8ef26062fcb9,292,Shoes,False
+8a4f3de1-5971-48f6-ad93-64a6a1dec148,294,Shoes,False
+74530f6e-302d-440c-843c-ac1aad9d57be,5,Hat,False
+b4cfaf56-3a45-4e71-b902-56cf352ee685,218,Other,True
+cadf29a3-b15b-49fa-ab60-34534d07e6bb,153,Shoes,False
+c60e486d-10ed-4f64-abab-5bb698c736dd,63,Skip,False
+51f52902-2209-4e89-a0a5-0b8d01572d28,56,Hat,False
+17f835b2-a006-42a3-8ce8-d16b593a8d11,151,Shoes,False
+d1ced6ee-7b6a-4152-9e9c-261db0f8f4c5,91,Shoes,False
+bf4d2b72-f4f9-47aa-ba99-d5bfedc68342,224,Shoes,False
+8b98a6bd-5fb9-452f-9057-38086fe7843c,245,Not sure,False
+167f23be-4615-498a-ace4-d0b0f64cc95f,259,Not sure,False
+8c2759e4-2ff5-4cf8-8ac9-88501c634cae,72,Shoes,False
+d7dfcea1-9e64-4eb8-9293-e570f48d4c01,5,Hat,False
+253dc2b9-f49e-4f55-9917-c9005c29bbd9,0,Shoes,False
+b00f4c40-c1b2-4fcb-9380-12b1134cd3ed,366,Shoes,False
+b739894c-5385-4b5d-a06f-26d57780161f,82,Skip,False
+83bd321b-ca56-4603-8851-7375d0740ecc,294,Shoes,False
+5eb1d4ac-85dd-4110-a807-863cfe114c80,66,Not sure,False
+ac8a9f3c-6436-4bfa-8a08-978ec833045c,224,Shoes,False
+2fda90ab-4110-4017-8805-8cdfe45dc02d,216,Other,True
+da8c5862-ca52-4e08-9654-830a21a33cc0,178,Other,True
+eadafb3f-4598-48f3-bc88-7cd88cb0b07f,154,Hat,False
+47ce5231-abc8-4ab3-8a84-8deeb79fabb2,154,Hat,False
+c0a3ae6d-9184-4570-a045-fcce55242758,65,Hat,False
+a7b367e2-59ef-48c2-93d7-bd3d17a12c3a,0,Shoes,False
+a1725635-3d95-4fd5-854f-b685edf504aa,244,Hat,False
+040d73b7-21b5-4cf2-84fc-e1a80231b202,336,Skip,False
+6388d73a-66b0-4c68-9a3b-2a1a71d1df6c,82,Not sure,False
+df3fb1e1-389a-4ac1-acd7-f791f0546c4e,178,Not sure,False
+9f747796-8b18-4019-ab9e-3a3e3cf60590,216,Other,False
+3ad2f431-cc51-45af-9e4c-8b13f3b6772c,131,Shoes,False
+15839171-a64e-4526-a4fa-314a7b2c72fc,141,Shoes,False
+ca487126-ba97-4491-917a-60ad64b8d0b2,274,Not sure,True
+f5bb1e14-cec6-436d-b13d-66a30d91e330,262,Shoes,False
+b7ac9688-55a5-4da2-b4f4-375dcc911760,262,Shoes,False
+e215d205-3c91-43c1-9711-77b7d5983e13,322,Not sure,False
+51e600b8-da42-434b-8953-c6fb890121a0,37,Shoes,False
+d22f5ca1-cf6c-457e-8775-ba65359cf639,361,Not sure,False
+cb2533ac-c01d-4efc-bf0d-64894a088b11,322,Not sure,False
+c9da02e3-2c97-49c2-bab7-0e4a6d0af056,96,Shoes,False
+4ae2cc71-9019-44e1-a5cd-3c9c788b21ba,48,Not sure,False
+0742eb19-1949-4e7b-91e5-845e8ce22a1d,322,Not sure,False
+c3215af0-fe2f-49df-9c25-01e24d2a84bf,228,Hat,False
+b34268f1-78ad-4e58-bc16-2aa0728c1f7b,41,Shoes,False
+bcc238bc-3ec1-4b8e-b93d-a2e3fa730f7e,126,Shoes,False
+321233fa-1ec7-4411-85d7-5683ec48c9f0,322,Other,False
+265683fe-7f9d-4585-ab51-bbe16a153777,135,Not sure,False
+ee368b50-0eaa-437c-850e-c807f75de78f,41,Shoes,False
+70d6fdd0-4a24-429f-a00c-dc946a90f9e3,37,Shoes,False
+33bccc3c-2424-41e2-951f-a597fdbf054a,41,Shoes,False
+189a94de-6df7-4723-993c-c0c4054f1624,322,Shoes,False
+f865c451-eb19-451e-8196-ffd05f777c30,41,Not sure,False
+4eba049d-e813-4af9-913a-53b6877cdda2,50,Shoes,False
+6ce1572f-bf7a-4940-8b4f-611cbac3f8ce,41,Shoes,False
+5435b7dd-b93b-43e1-8bdb-0bc8797df73f,262,Shoes,False
+4d208eb7-87b4-4c42-a9df-440957cf7a3a,322,Not sure,False
+de853711-0b97-45a6-a794-3c424246db03,50,Shoes,False
+b2d00753-c0bd-48f9-95f2-18a91ea62206,126,Shoes,False
+d9d9456b-3398-4684-9d0b-e52dfbd0e491,262,Shoes,False
+3cf61c2b-7afa-4e63-8cbf-c163290dc67b,54,Shoes,False
+3c4df256-fc57-4379-8368-0c1fa0effcae,322,Shoes,False
+802451d1-e9e5-411f-acf7-5d9fe2f0348e,322,Shoes,False
+1d0766f5-2d34-4312-9f1e-a5586d448a92,322,Not sure,False
+73a70ab0-4fc9-4973-b6ac-c8b8057c9989,322,Not sure,False
+8232d894-43f1-4adb-8622-5df9d65929c6,262,Shoes,False
+9a7ca413-4c0a-4800-8f08-95e491336b4d,96,Shoes,False
+00f6e504-7c27-438e-a5d7-bc65e557bb2b,126,Shoes,False
+019a8ba6-9048-40ca-8d2b-c9dfaaa00286,262,Other,False
+d7313adf-dbca-45cf-b3b1-8b1dda977adf,228,Not sure,False
+e9c4090d-6f3a-4142-bd36-e5eebc57d641,96,Shoes,False
+6c2f3d48-8f30-487e-9244-ba65c5110a8d,41,Not sure,False
+982db6f7-d9e6-45c8-8e33-51efa11d55d4,262,Not sure,False
+b2d23f7d-32af-4b91-a8c5-2cb5b6cec6b1,262,Shoes,False
+c38d4dba-d621-40da-a02e-fa89fcd9b9c1,322,Not sure,False
+5e577f40-dd22-4b40-9827-ce6cae5ac3fd,262,Shoes,False
+c48bde60-ed5a-4415-9c41-6d0d79a55874,41,Shoes,False
+962253ff-260f-45bc-98b3-119468d98354,322,Shoes,False
+69ccacd6-4b12-4317-92bf-6e724edc9573,50,Not sure,False
+c8582c70-17af-4f48-a866-eac7e0572560,37,Shoes,False
+d70e5ed7-bb24-4a64-b228-36c0b78f4861,48,Not sure,False
+38935bd7-2d76-4895-9cb2-9ef80d2a5383,262,Shoes,False
+48ce34e6-f98a-4992-806b-04876b985808,48,Not sure,False
+f1727c58-900c-4aca-88a8-10ac8e1bd7f0,181,Hat,False
+a3c97765-78c1-4d49-9792-c19bddf27a17,41,Shoes,False
+84cfca64-c7c9-427b-af29-6afa22ce7a8d,267,Shoes,False
+ce9448ef-6e8b-4ea3-a26e-6725f07ca177,45,Not sure,False
+9aa12a04-a995-4ce9-b9cf-46e525a20cb8,181,Not sure,False
+c66eada2-44f3-4362-ad93-fcd752eeaca9,48,Not sure,False
+fee9db79-b9e5-48d7-b7c1-4e66c1f87e82,181,Not sure,False
+373df1d1-d11f-43cd-8b96-c80520515a95,267,Other,True
+99066018-e806-4f19-bfb2-260b8b8a65cc,322,Not sure,False
+0b7dc2e9-a9e9-46ed-b4e2-8b91e1e720b0,361,Not sure,False
+05d5a650-196c-45f0-ae33-4ee8b79e83de,48,Not sure,False
+a0ef5ecc-7dd8-4dab-947d-dc978c127d94,181,Not sure,False
+eb5ad110-8773-40d6-a353-08ea8cf724b0,260,Not sure,False
+2f96b4e8-3af7-4b3f-9488-69a51df7a917,181,Hat,False
+d7043df8-03b6-413c-ae3f-b96f0782e411,181,Hat,False
+c326c1a3-20f0-4d01-b7ab-84c2426024b2,267,Other,True
+57288490-69be-4a59-9021-552daa78ace3,48,Not sure,False
+5ee64fe1-3754-4aa3-a652-6bb31a2b4ed3,181,Not sure,False
+5dd38f14-8fcc-415c-a07f-6712df46ac4c,181,Hat,False
+99df5351-ca44-4291-9fc6-844993b24280,262,Shoes,False
+77ac7128-923b-4796-a0a3-8d91759bdaff,8,Not sure,False
+454fd50e-89eb-412b-b16c-17f1730ed9b5,37,Shoes,False
+254f2632-473f-419d-b3f6-ed3d80d99110,181,Not sure,False
+f3c56fc9-d9e8-42cc-947e-8cb1f22eef21,181,Not sure,False
+8f945c82-4d26-4c26-a525-bd785b7d73c9,126,Shoes,False
+fe326a13-1d99-49d2-adc2-32538381a486,181,Hat,False
+6d8a4334-7ebc-4f7d-88b5-45027c655b20,322,Not sure,False
+c61f8936-093d-4080-a1d3-321c191b3c8b,181,Not sure,False
+2fb68610-0213-47ed-b7a3-f8268ffff8f9,262,Shoes,False
+10bee57c-5381-4e65-8f6c-5e1d0ce00480,267,Not sure,False
+81ca48c2-cf88-4791-9eb3-ed0fe53f805a,126,Hat,False
+d56b676e-1f28-4c56-96d6-070237e2a43f,181,Hat,False
+c187a68a-1eb2-416e-ad52-52012ec90122,181,Not sure,False
+adff637c-852f-467c-b781-0934d6258b7c,260,Not sure,False
+4bfffb22-1c26-4d36-9213-30edd93b0899,181,Not sure,False
+d9024c75-93f8-4b22-aeff-f7966d924c57,181,Hat,False
+082b5872-8835-4ac6-8606-392fc24ca3c7,291,Not sure,False
+6a6f9545-c2bd-4c2f-aaf0-3e480ad120f1,48,Not sure,False
+45d15d0c-2e2a-4cc0-99a4-f6bc2066c572,260,Not sure,False
+097abdb7-f064-4cb6-b2e9-3c0b8dc1646d,8,Not sure,False
+9481b974-5fef-4f96-acc8-8b6c8b0416bb,181,Hat,False
+7d5a20ff-6431-404e-9870-78140166cf7a,262,Shoes,False
+75b7e88f-093d-453a-9238-a91e18ef80f5,291,Shoes,False
+d10acc75-b240-4e72-822e-7f1279ed7caa,322,Shoes,False
+094ec540-c079-45ed-a685-479e9f617168,267,Not sure,False
+047b4988-aeb2-423b-8a2e-163477a6cae2,181,Hat,False
+7b829bc4-fe3f-4fc8-980f-1a3958a4cbe6,8,Not sure,False
+530c78c5-4fda-4abe-9f01-8d329524ab4f,322,Shoes,False
+cdade857-75fd-4313-bb17-a1facc206b7f,48,Other,False
+f5841c92-32d7-4419-8dbd-8eb7a6343b91,267,Not sure,False
+dec0cfa4-99d2-440e-9cf2-1f254d9042ac,126,Shoes,False
+9563f5ad-1243-408a-b8de-c9773232fe4b,181,Not sure,False
+baf70158-25de-4d08-9981-e7c160fa87ad,181,Hat,False
+e6471480-4f8e-4b53-ae92-9bab2e477571,41,Not sure,False
+f04703db-d5dd-4e71-9c48-9d6c20b90545,181,Not sure,False
+4ac3d6f0-a7e6-4197-899f-d3a65ae1ba7d,37,Hat,False
+d4b0b957-5632-4df1-aba6-e562e2a84687,322,Other,False
+4976873a-5058-45f9-b994-3d79868533a8,181,Hat,False
+678edcd0-607e-433d-8433-46e11fb24df3,322,Hat,False
+f6a15b04-b0f2-48fd-9179-7e6b0e409291,267,Not sure,False
+e938611b-9f82-4096-93ae-536ab6d7bb4d,37,Shoes,False
+2cc362ac-4f5f-421a-97b4-311a887d7a69,267,Not sure,False
+53ce8ca1-9407-4cab-9d4c-0f8709aded5d,181,Hat,False
+77f017dc-642a-4214-b21d-8b666e58de39,181,Not sure,False
+f18043dd-b667-41c4-ba80-38299c49c399,181,Hat,False
+5e944547-5d37-4b1a-a544-64a250377e4d,181,Hat,False
+1d8b7b5c-4657-4ed2-9d83-4a7ccac544f0,322,Not sure,False
+cedf742b-bf77-4240-93cb-c02b6e473593,262,Shoes,False
+eb5b5b2d-1db8-4a2a-9ab7-53067df7558b,181,Hat,False
+43b4bd38-ab47-4ebf-8862-0eaff744b047,262,Shoes,False
+30021bac-2f3c-4405-a887-9d6cdfef2e83,262,Shoes,False
+23ebdf1c-4435-42e9-83d1-a48834f97937,181,Other,False
+2d39c5f2-3441-4c9d-8dc7-00b940fa64a3,181,Hat,False
+79307c6e-cc11-422f-8b55-d01148cc94b3,181,Hat,False
+b319fcf5-1e86-45d3-9f59-7a051f20a2ba,41,Not sure,False
+9214e105-f664-4d98-8e20-9e69d41480ae,8,Not sure,False
+88c1f26d-5b7f-40da-8d67-79d1ac412450,267,Other,True
+b076b1c5-4426-46ec-9e15-4c785586f1c9,262,Shoes,False
+22745622-ae32-407f-9af1-9a25eb79d7b3,267,Hat,False
+ad5095c6-ac1f-400e-b75a-3eb389b8ffbc,181,Hat,False
+e4bee2e0-0ccb-4a3a-af3b-5d02a6456e92,181,Hat,False
+65368501-a7a8-4552-9035-7e812b9b4828,291,Shoes,False
+e9df3017-1c35-4754-9e1c-efcb34c6d064,181,Hat,False
+267e5236-71d5-46cd-9199-58003922f6ca,181,Not sure,False
+f5dbed9d-7455-4876-9059-bc90c0519ed0,262,Shoes,False
+6a4991e8-0570-44ae-acc3-a2b3273eb26d,262,Other,False
+c3390c77-e055-4a94-9f09-e8e9750192eb,181,Not sure,False
+4d6654e7-cf3e-488e-80c2-28b82f6dc8e8,48,Not sure,False
+a1935717-7c7e-448c-9359-9c958ebbd2eb,322,Other,False
+c943efe8-e89e-45be-8698-d4ecef104e86,181,Not sure,False
+1e8e4b19-3923-44cc-a2f7-4d9adad74a6f,8,Other,False
+6deec63d-f627-4faa-9bfa-c4e0a3af691e,262,Other,False
+085ab080-374d-43b1-887d-3224f77002e0,179,Not sure,False
+9c97e52f-7cf4-4aa5-87e4-c3478108aa22,267,Shoes,False
+b3586849-9c97-4f0b-81cf-80664fe91e08,267,Shoes,False
+e4945488-f68e-4e3a-919d-3ecf855d1a62,181,Other,False
+7812a119-1417-4f7a-8209-72f5081f4f26,181,Not sure,False
+0979a14e-051a-4659-8e87-2f6a424e2c12,181,Hat,False
+c957ec19-d5ef-46df-b30e-57507c6a5b71,322,Not sure,False
+5fea042c-f2ac-4523-a813-fc0eae2d9472,126,Shoes,False
+982feb6e-caa4-4cbc-829f-19f70294a713,181,Hat,False
+7cad8857-e522-4cc5-9985-caa87bb3d300,126,Shoes,False
+dd3a147d-98e1-44c6-8537-204df50da9cf,8,Other,False
+739d3866-32f4-4768-85ef-6718346c2175,322,Not sure,False
+fad47fcb-5858-4f3b-b216-499221be7fcd,322,Other,False
+f88a9c13-fd71-42e6-9ea6-8b0597f1cce1,61,Other,False
+d23719ca-4890-48f7-8cc2-3477c047cf6e,181,Not sure,False
+c967b9f9-2957-4e44-a521-59cafb945abc,181,Other,False
+c46870a8-412f-4fa6-8e37-b42f9b025782,181,Hat,False
+4423eb84-850c-4f82-8bc6-01b7fee5c1ef,181,Hat,False
+216ddb53-2a80-4218-99b0-b5b721744fc3,181,Hat,False
+c0759ffd-48a4-439e-9bf1-436df50d828e,181,Not sure,False
+8e3fd101-4908-4d31-9942-6a941d343a95,181,Other,False
+66ce58c5-5d0e-4469-9d9d-91f4ff185bfb,181,Hat,False
+00d94e21-5891-492e-be0e-792e7338c077,181,Hat,False
+d8b6e902-1bb0-41a8-9ffd-25309c18f1ee,181,Hat,False
+5a80d878-9302-4167-a68d-a34865479fe0,352,Other,False
+7c28df10-5bfc-4deb-b57f-6c292f07b98b,181,Hat,False
+88d7e8fc-4ab1-451a-ad6a-0d8e12f5f27f,96,Shoes,False
+5f36ec16-d10a-4952-bba7-bcf2923ca5f6,181,Hat,False
+e58486f9-995e-425a-92e0-f3f84c075f75,181,Hat,False
+a92a4376-1c79-4fcc-a220-de33c580d680,181,Not sure,False
+c5afa5d8-aa75-4836-872a-de9d93d091af,181,Hat,False
+1ea1d5e8-6613-442b-822c-f10319d14da3,181,Hat,False
+04dd77eb-4233-4a57-9b0e-3136ecf6967e,37,Shoes,False
+0f181177-35de-4a8f-96f0-5e81f5ac34c1,181,Not sure,False
+8aefb1be-0bee-443c-83ba-eea331a5c27f,181,Hat,False
+d7602a0b-ddf5-4087-8a83-4e1ed8092f7e,181,Hat,False
+29c2d4f8-f682-4995-919b-2ce2a9a64c1d,181,Hat,False
+32bc2243-4812-4759-8ab0-828370114429,45,Not sure,False
+a4b73bd1-c7b4-4128-8984-999ef889a381,267,Other,True
+c08ec2c4-38d7-4bcd-9c18-1d0a1abe33e1,181,Not sure,False
+e9b2a243-c484-4903-8fd9-ed6259515db5,262,Not sure,False
+7629249f-74f2-4423-a66e-0047ce21e3b0,48,Not sure,False
+dd7c96c1-094c-4e0a-87f0-912c0c4a1974,181,Not sure,False
+b797e1ce-cc26-4fb2-a8d3-201a9aa72f63,181,Not sure,False
+38cf3258-0817-4a90-917c-5bda3c93bc99,267,Shoes,False
+fae00db0-b571-4947-8a6a-ad7edb132a75,181,Hat,False
+47fb9c62-cebe-4523-807d-a998db17785c,41,Not sure,False
+f9712e54-9a7b-4e96-b99a-c43d2832a0e5,96,Shoes,False
+deb8c9e4-bf9a-4e0d-b32b-19e267bda977,41,Other,True
+694562f0-bdc8-45a3-befc-2b2298d10507,48,Not sure,False
+75557d1e-b607-4918-82d0-b3f14f31d5a7,37,Shoes,False
+6d47887d-2e09-447c-a3ef-43c0e8bb4da0,181,Not sure,False
+5d967f14-724a-4f6a-ae2b-f34287c85ce0,37,Not sure,False
+82fd1225-3950-496c-8bbd-36f57007ecd5,228,Shoes,False
+92f643b6-e4a1-49d1-a695-2257ff1c617a,181,Not sure,False
+1194757c-6518-4f24-9cbd-070b42cf4bc6,262,Shoes,False
+13a17d51-3560-445c-8802-8749fcf27ed7,181,Hat,False
+4614c2a3-0e92-4c97-913f-0b52cf2879f9,228,Not sure,False
+53f03d04-13bc-4a1c-b733-ce39e13ab2b9,267,Other,True
+5e6fbee0-4783-4744-a6ba-e37a56e7d347,181,Hat,False
+30a55a1b-8e00-4df0-afcc-7ea3992db85d,181,Hat,False
+3d1948c4-067b-4f07-9310-7becd16dbd0f,181,Hat,False
+bbddf658-d381-4df6-a87f-06c14dc588ab,181,Not sure,False
+9016f21f-b6d7-469e-991f-aafca7c6c9ae,37,Shoes,False
+f7b209c5-c0c1-4ff8-b643-0b0dbdd1d600,126,Shoes,False
+75eacbac-ea83-4dd2-8d3e-18954399fc69,181,Hat,False
+76bf8091-4b76-41f9-b7a8-825747e4f39d,37,Shoes,False
+b7358481-920e-449f-ae7d-3298b9cb9fbb,48,Not sure,False
+2988eee7-4c4e-4601-9d83-5033c3c8c5c0,267,Other,False
+e454baf3-5081-42fe-a145-e244e9a5edd2,267,Shoes,False
+e2391cdc-85e5-47f4-b320-47a207fc7fba,267,Hat,False
+ca89967b-ecb5-4037-9d8f-6e029e670d8b,181,Not sure,False
+6190369c-a306-4fb6-801e-98ddcbe21435,262,Shoes,False
+feb9c05f-55c1-465f-9b13-3c933302a91c,267,Shoes,False
+41ea1af9-7109-4c78-92fd-89227ecbf55e,181,Not sure,False
+d68db0de-f19c-409f-a1d2-11beba864afb,37,Shoes,False
+d995ac1f-fbd0-482c-a308-dafb6a93cfd0,181,Not sure,False
+be33ec4c-a7d8-4a8a-a15f-e2d5c993decb,181,Hat,False
+76bec031-f9e8-4b13-8b28-e4d216ffc29f,96,Shoes,False
+153a69c6-4c18-49c0-a3d5-8af2ce547fa7,181,Hat,False
+66495fbc-54c7-40f3-963a-edf3d54d5354,8,Not sure,False
+aae17fcd-a7c4-462a-8006-e0e935d34b3c,181,Hat,False
+4f04a31f-6589-4fe2-8a95-a42f6a164bd9,181,Hat,False
+02ac7ea1-a983-4584-a121-4a0c752448d2,41,Not sure,False
+340e3716-5961-4c41-b5a4-6a568b7d1e21,267,Hat,False
+85413d1c-02d7-413f-8b72-09629a3ceddf,181,Not sure,False
+d794c5f1-e227-4007-ba34-8192faba5a05,181,Hat,False
+5dc66d9a-3d09-4f2a-824c-6f91ff3facfd,181,Not sure,False
+b33636c7-b662-4a4e-a90e-705b0eb2ed18,260,Not sure,False
+5ddedf0c-2cfa-4285-b384-d39505a815a4,37,Hat,False
+f7536e56-4e2a-4fd6-b92b-70a4243bf86f,181,Hat,False
+d2084754-936b-44b0-8a16-fc8db4dd91be,267,Shoes,False
+96fcc393-9a60-42bb-9535-3342d95e7b8e,181,Not sure,False
+3f50fdef-ce2c-4409-b2a1-92497179f86f,181,Hat,False
+f5436cdd-1731-4644-89bd-ffddcacb498b,322,Not sure,False
+4bb006b8-1b11-443d-abb6-62b38a6228fc,181,Not sure,False
+7e13df93-8a2f-40ce-b744-b87893350e85,181,Not sure,False
+10848a2c-9c69-4073-8add-07fd0770c275,260,Other,False
+6ad7866a-b3cc-4df2-8571-dd121a1180df,267,Not sure,False
+c0486dbc-10b1-420f-8ad7-01f892ca3abf,181,Not sure,False
+bf6d2741-1f69-4a08-bfbc-7660535d805b,181,Not sure,False
+fe0b58d3-55e6-4f25-8b96-194b38c2c3be,322,Not sure,False
+4340f781-12e7-44b5-b00e-2cd390f501f8,8,Not sure,False
+d8283d6d-3b5b-499c-94ef-4a84407a9d3c,181,Hat,False
+a21482b8-cc00-4282-ab2e-40d1d361b818,48,Not sure,False
+65f56e85-fda3-4f9d-a88f-15ae9739ff1a,181,Hat,False
+82a77d69-da3f-45c8-9479-ea3dd400d7bb,181,Not sure,False
+5a9003f8-54ff-4b52-80c0-17654da7f333,267,Not sure,False
+0954ca76-1637-4329-ba91-b2d6df90c486,352,Other,True
+44d86d13-377b-4a4f-b51c-7155c3e48fbd,267,Other,True
+61327eff-6595-4d0e-8e02-84b93f60efae,48,Other,False
+d47373ee-c527-43de-831f-f8006c109476,262,Shoes,False
+929c8097-c1c9-420a-8813-f4b25fecc416,262,Shoes,False
+1558e0ca-2ef3-402e-bf6c-d2d62c974cd4,267,Shoes,False
+d09be031-92c0-4b14-bb7d-6d4926d3f6e2,262,Shoes,False
+f76c2db9-9d37-4116-98d9-e3a94e5af08a,48,Not sure,False
+87d8f118-3025-4dc8-8edd-9e4ea9675cf5,260,Not sure,False
+d132f393-d724-4078-82a3-51987e68d94a,45,Not sure,False
+ac9c57a4-51c9-4f87-8061-41528ba3b7ce,181,Not sure,False
+1276da4d-bc2c-4afd-939a-1019a3a17978,181,Not sure,False
+3cec9361-ba8a-41be-ba83-dd438e6c0a3b,322,Not sure,False
+cdcaaf73-27b2-4745-b5d0-e59b2c470fa9,267,Hat,True
+073458fb-ccec-4351-ab5a-dfecaee67715,48,Not sure,False
+a26fcf8f-e1a3-4607-9854-9afef6745c86,181,Hat,False
+de697750-a1ce-4595-8836-47e5be76d1da,181,Hat,False
+de7bfa20-e65e-4d52-a17a-b023a24f0918,181,Not sure,False
+a17ff9a9-d8ef-4a86-bed8-40c0a7fc7b7f,48,Not sure,False
+2d77ba82-6ebd-4cb0-8e3b-338414051968,96,Shoes,False
+7cb5e820-aa96-4c1c-9146-29d92285a677,322,Not sure,False
+1e0a7310-b177-4eb5-afa4-757f2d9d55f2,260,Not sure,False
+72b715fb-66f8-4b51-8ace-1ac211e47a10,295,Not sure,False
+5bb088ac-ea91-419b-851e-1b04b7ce57db,322,Shoes,False
+09f0db06-5f01-468b-bb60-54a3093f7c27,262,Shoes,False
+17e48b37-4d0f-4899-b506-235cf166c621,267,Shoes,False
+49d3d0c4-851c-4571-9bc2-783156945a67,267,Shoes,False
+88463beb-5861-4d32-87f4-791263f2d69e,181,Hat,False
+f0a5f93c-e823-4339-a03f-21ac03a3d22b,181,Not sure,False
+9f711dd8-3cef-4786-b0e2-f48df57e3684,181,Not sure,False
+2199f7e3-4474-4ebc-aeff-4da50d2e49d5,204,Shoes,True
+208c452c-6393-4f47-bed4-eecba5fd91e7,227,Shoes,False
+41a628eb-ba8a-481f-8129-04df7133726e,204,Not sure,False
+248e4cd0-d007-4f0a-827b-291f29ca06ae,204,Shoes,True
+2fbe30bc-9089-4ff4-918b-43a4432d5408,204,Hat,False
+73c325ed-47ba-4df3-9b04-d8acab202244,204,Shoes,False
+70b7155d-0a71-4d47-a270-29be523d8800,204,Hat,False
+47224900-97c5-429f-8e2e-7368a715fff9,46,Not sure,False
+136ce333-cac2-4e57-816f-8b213fd35e9c,204,Shoes,False
+9d8462f4-0750-428f-949c-f5769154647a,310,Not sure,False
+148570c4-af0c-44c6-a831-43a4e29fa2b1,204,Not sure,False
+7a0809f6-1a20-4b70-8a02-3a8b48325f46,204,Hat,False
+07ed7f3c-c23e-4454-b751-b2120967f388,204,Shoes,True
+09462982-26b0-4a30-8700-cc049fa37280,310,Not sure,False
+a5edfe23-5bb3-48d5-a296-03d0f623d531,204,Shoes,False
+a5f63d6d-1649-4089-8703-2f2e1832d8e9,310,Not sure,False
+2a00982f-4393-4e2f-85f7-bea287568be2,46,Not sure,False
+d01cab9c-2fd6-4756-9e53-7b183f4269ae,204,Not sure,False
+760cc6d7-f626-4b59-a163-7d31ed3d610e,310,Not sure,False
+1a7c730a-ce5f-4d78-b300-59718bd1f0fa,309,Not sure,False
+5d147b66-5238-4ed0-9c6f-c68286fea4ad,204,Shoes,False
+132e5fa5-ed38-4293-8dff-20727b6b5ac2,204,Shoes,False
+b554f97c-8eaf-405a-8cbc-b80304c2da94,204,Shoes,False
+693cf00e-0465-4645-9779-d9f42aae09bd,227,Shoes,False
+db57ad5b-313e-400a-817f-a5d87dec0ac0,204,Not sure,False
+fd235c36-a30a-4aa9-8cb6-d1b0a450d737,204,Shoes,False
+e10cbb58-21ed-45f1-8447-40bcb7356284,204,Not sure,False
+0ca7f456-e16e-4afe-ab4e-9639719ec0b5,204,Shoes,False
+425050a8-15a4-432f-8454-7e81a6ea1116,204,Shoes,False
+0764e0ee-d399-4ec9-8cba-8d4268540cd8,204,Shoes,False
+f3510847-65cb-4b60-8d72-4c02d5ae6c85,204,Shoes,False
+6aaa8bc0-140f-4c1a-9297-cabcf5f238e4,204,Shoes,True
+44462f8e-af15-4025-bf4d-3c76831a8e93,204,Not sure,True
+3a6e9685-a8e0-479e-8ea3-032f543060bf,204,Not sure,False
+b1cdebb9-7c51-442e-9ae6-4adba2ea7e0a,204,Shoes,False
+735d9aeb-f7c4-480b-a773-5384bc13d171,204,Not sure,False
+54120c82-5bb7-4bba-a781-af18362eb24c,204,Shoes,False
+a3afcbf4-8cfc-45ce-88ab-730bdc369cab,204,Shoes,False
+cb625c0a-230e-4eec-8a25-8f882fe8e6b2,310,Not sure,False
+71b5444e-871f-40ce-bcd9-38fb85e193bd,310,Not sure,False
+b94ae406-239e-45d2-a40b-1ec2fb0a8d17,227,Shoes,False
+a5f0156a-eae8-410d-a8a8-5de1784a72b4,204,Not sure,False
+70839ad8-08a0-455d-98e4-746cefbb1091,204,Other,False
+e4acdca8-db9f-4209-8c03-5739890b4899,204,Shoes,False
+84450c41-da8a-41e2-a0c0-67ec0363cf9f,227,Shoes,False
+6911b9c4-e3f6-4ff0-9451-610dce3c6ebf,227,Shoes,False
+da73c56d-32ac-4d66-bdb2-82c50adcdde7,204,Shoes,False
+1e170a9f-9437-4eae-bd67-389c48b93ff9,204,Shoes,False
+1732dcaa-2806-49e4-bf1d-34ab75011593,204,Shoes,False
+9ae53cee-51b6-4255-88b9-836b9c8903f4,204,Shoes,False
+db2cbe05-735a-4d78-9202-d537d6a1a166,204,Shoes,False
+18ff3e0e-6676-4f26-8be4-a992217ac524,204,Shoes,False
+52fe0bae-69d8-4477-9e42-05d61a4e8364,310,Not sure,False
+2c174a24-c95f-4c2d-9a42-64112df99dbe,310,Not sure,False
+c58c46e1-68e6-4272-8e37-09757b271386,204,Shoes,False
+7ef8fa2d-eda1-4d3c-8dac-31b3fec95c3d,204,Not sure,False
+d116fe9a-a72b-49e2-806d-e92f3a67a032,204,Hat,False
+fcd313d2-0e91-450d-a613-e9f5e91a47da,204,Shoes,False
+9e042afb-d2cb-49a2-ae53-7cd54995f78d,204,Shoes,False
+07d88b75-85a4-407b-aa73-12294a2ff9a8,204,Shoes,False
+01ac5fe3-c86f-469a-b2bc-395580ad53ad,204,Not sure,False
+1d887da7-8102-488b-b0f0-ff8c9d507926,204,Shoes,False
+973dc4ec-5548-49aa-9c42-718291432a3c,227,Shoes,False
+604486df-573b-4eb7-9c78-7b0a5b1b7392,204,Shoes,False
+110dcf71-51c7-4b18-9a45-5d3dc1fef6d8,204,Shoes,False
+7e08bfd5-248c-4905-ad23-4c347d16037f,309,Not sure,False
+562fcdc1-cda7-40cd-bb7b-9b2c908d0931,204,Shoes,False
+5689e129-a7a2-4560-9df5-7712ec00ecc0,309,Not sure,False
+c59318e0-8cb9-429a-bdc8-a3843a59d755,204,Shoes,False
+4c5c6f3e-97c6-4789-ada0-5e39de462fd1,46,Not sure,False
+335580c6-8ec4-4d8f-b250-ee0de54575dc,204,Not sure,False
+0426bbd2-0c53-46bd-b199-199b1f807cd1,204,Not sure,False
+b6121e04-b2c6-439c-ad3a-6257dcb372a6,204,Shoes,True
+2322e330-3abd-4e18-a61f-821d169fb2c2,310,Not sure,False
+72650b8f-3ca0-40ac-80ec-09f01985af9f,310,Not sure,False
+ecd45864-ec3c-4193-90c4-2bc4b3a38eb1,204,Shoes,False
+264f8d64-c5f0-45ab-9361-8ea9d8e0f5db,204,Shoes,False
+a7d4c4ff-ff10-4418-a0e8-32b2bdb33d99,204,Hat,False
+08d39771-efe2-49e0-ac89-109f7cda7291,204,Shoes,True
+b7883a04-4a25-47f0-b470-4ab70d3dd58d,204,Shoes,False
+8499bdb4-e26f-45fd-9a70-fa9663d19144,310,Not sure,False
+fa44b5cf-4029-4460-b2c2-cf322e726c57,204,Shoes,False
+739882e3-cdcd-439b-b8cc-e52e0cd41570,204,Shoes,True
+08f6598b-fbb1-49da-9e73-4366d8b6d028,310,Not sure,False
+7966b04d-f4fe-4be5-97a6-65e1ac262ec7,204,Shoes,True
+3e35227b-2061-46eb-8379-a6844a4bd5ac,204,Shoes,False
+6b1c9f42-c52e-4690-836d-d62e66d48ccb,204,Shoes,False
+b43c6b80-8b07-4b95-946a-956673d18310,204,Shoes,False
+c95edeaa-3884-4be3-b4fd-602782b9ccb5,204,Shoes,False
+2b54e651-5d43-4f24-9e9e-a58ce16d7c88,204,Shoes,False
+2d986f3f-de01-498a-9657-68e28c84a6be,204,Shoes,False
+4797602a-efe9-438d-859a-3db113007ef9,204,Shoes,False
+2be8cf7a-5b2e-400f-a826-785997af532a,204,Shoes,False
+c399e385-258a-465c-95d1-ba216c16d7d1,204,Hat,False
+7f3c9738-92af-49a9-92de-b7e762a93e63,204,Shoes,False
+9111788c-4ef1-41ea-a3c7-95622cd94c55,204,Shoes,False
+833196c1-b665-47e1-be53-116eef446b69,46,Not sure,False
+ab3238c6-2607-4850-8a17-3e9027867a6c,204,Shoes,False
+e6a1b8e7-421b-4840-aa49-3d325064ca80,204,Shoes,False
+d4347691-a801-44a8-8e6d-87faea3db2a3,204,Shoes,False
+9c7475ee-d095-47b6-a1e5-a83b8be68a6f,227,Shoes,False
+ded1a7de-1001-4fde-97ee-1ea86965ff6d,204,Not sure,False
+bade5af9-c62c-4f10-9b52-c31f50211d48,204,Hat,False
+e31aa5e7-8b5f-442f-85e3-94225db07928,204,Shoes,False
+bcc1aec3-9913-4a2d-b6a0-8f4d97e58b0c,204,Hat,False
+7e020806-9182-44e5-a9a2-89a88f06f047,204,Shoes,False
+a46832d2-a6fd-43e4-a447-4193f5071789,227,Shoes,False
+bbd52702-8038-4658-bcab-d6ee6586dd01,227,Shoes,False
+7c231127-1537-4e7f-af6a-9660f74b477b,204,Shoes,False
+3ce22c08-b572-40b8-bbb6-25d95adf8a5f,310,Not sure,False
+a353e037-381a-46a0-b0d6-10e1f1a7ebbe,204,Shoes,False
+d34f9226-9481-48c9-bae8-46642a640560,204,Shoes,False
+2778a301-1f5d-4e64-8b03-f0072c03a47b,46,Not sure,False
+7b6b3060-52d2-419b-8479-0fd5b731a760,204,Shoes,True
+9c5d41ca-7d77-4a63-becb-72a20224224c,204,Shoes,True
+c236c933-e78f-4e73-8ce6-1630b3a6c91f,204,Shoes,False
+2e8fb1d9-d2f8-48df-b0fb-583df0b4c5e0,46,Not sure,False
+b03f064e-6b4b-4591-89f8-4d83b698a469,46,Not sure,False
+a762dfc0-8da7-46d4-9ef1-3c7a085142da,204,Hat,False
+28673a85-7acc-48e8-ab1f-cfa736aa2fd0,46,Not sure,False
+e6230ea8-cef3-4046-bccf-6d78135ad658,204,Shoes,False
+3c13ee15-034d-496f-bdfd-6365424dc0ad,204,Not sure,False
+d3e084a7-7471-4a4d-8b2d-8522832839ed,204,Shoes,False
+cd5db7ac-77b1-4b6d-86f2-3ad1323029c3,227,Shoes,False
+8eb38418-f6c9-4681-87ff-b4eb7b76f3d8,204,Not sure,False
+5f838a1c-6ab5-4629-a7cb-4a4755d408bb,204,Shoes,False
+2a12baab-f020-42e3-8e6b-5d82e3ed0b55,204,Hat,False
+6013aef0-6c67-4877-8bcd-1c56553f0c07,204,Shoes,False
+7a84a64a-4fb5-4aa4-8835-96aa2a8dedcf,227,Shoes,False
+9401f8a2-b495-4383-b5fa-cfd2c414bffb,204,Shoes,False
+0dd87e47-ca85-4d5c-9fd1-59f5a01eb656,227,Shoes,False
+ebb7b9bb-bae5-4865-88c1-3940b7456f40,204,Shoes,False
+8030ef80-857e-4485-a29d-af320acde3cf,204,Shoes,False
+d3040523-1dfa-4cb4-ad8e-3845b75f5ab3,204,Shoes,True
+f8718971-1b03-4122-92c6-b019743ea795,204,Shoes,True
+a0a6a791-141f-4a5c-adab-84941f073e90,204,Shoes,False
+582d11e0-76bc-4ea1-ac4e-9b8dd752e4eb,204,Shoes,False
+29003421-15e6-41f1-9c65-c0abdfcfaa6e,204,Shoes,False
+cabd3005-f353-4b1a-8782-a6f298445cfa,204,Shoes,False
+c79342a6-6642-43f2-9822-a4eb22ebceb6,204,Shoes,False
+b6c29a96-b6f5-4b91-ab45-e6727d02ad2d,204,Shoes,False
+1f971462-0ad3-45ff-b99d-c3d147eda46f,204,Shoes,False
+b232d13e-54fc-4c3a-9479-040932738ab3,204,Shoes,False
+8dc068c8-245a-4d42-9beb-d704fb7d3feb,204,Shoes,False
+49cf6cd7-48aa-4ce2-9bb2-36edae7eace4,204,Shoes,True
+2e085c89-10fe-4a55-92fe-23acdb6d9990,204,Not sure,False
+672924da-6d6a-422c-907d-2b5ba69b0ea7,204,Shoes,False
+ca44f511-7557-4eec-b87f-249c427c2697,204,Shoes,False
+77a6cb9b-1f6e-48f9-8e32-d100f9c093e3,204,Shoes,False
+16fd381e-9da4-493b-aa53-c217eab6bff0,227,Shoes,False
+f6486e32-eaed-45e2-b506-2a71c83d36a3,227,Shoes,False
+2c116a8a-43d0-4e46-a7c9-f6bd47def3e0,204,Shoes,False
+bf5d5e96-dcd5-43c8-967a-be341517c6cd,204,Shoes,False
+02543402-d766-45be-a111-29d387e04e2f,204,Shoes,True
+1c948411-aadd-4a6e-bf98-a7e7ddd3397c,204,Shoes,True
+2acf8648-b4b0-4127-b27d-687880ffc29d,204,Shoes,False
+23d3a6c9-a2d5-4cb3-9ea1-49350c827496,309,Not sure,False
+8bac5eb3-1596-4e6d-864b-adf0c89fec0f,204,Not sure,False
+ea509728-451d-4a77-9101-c82ae0448b31,204,Not sure,False
+c4f5a412-86e0-4573-b1fc-d771caac144f,204,Shoes,False
+7062b651-e729-4829-a5fa-d827f450c7b8,204,Shoes,True
+dae8c9d7-d344-499e-9253-57bb2a777fe5,204,Shoes,False
+4bef29fd-fa24-44b7-8626-f2230fcd53ed,204,Shoes,False
+cc34d80f-6e80-446b-b9a7-3927f857d0a4,227,Shoes,False
+d736efbc-9d18-4994-a9a7-2e4ad195f94d,204,Shoes,True
+242800cc-22b6-4b9d-94c8-a40851021644,204,Shoes,False
+7e970ea2-6f5e-484b-a0d0-ed8da34d78fd,204,Shoes,False
+c5e73c6c-a4c7-497d-b98b-ab6bf8bdb4eb,309,Not sure,False
+edaaace7-0a33-49c6-9ed5-1c44e9f02e9d,204,Shoes,False
+9488678d-38f9-4888-b117-28a982ecf6f5,204,Shoes,False
+1d2693cb-8d6f-4119-9105-58144a512c34,310,Not sure,False
+65e038b2-c84d-4e95-be70-e58fab54f729,204,Shoes,True
+2dd75b86-4a8f-4ea6-9b23-61a0da268def,204,Shoes,False
+cd9a9b0b-1d68-4e8c-bcca-3c6bc89b5d9e,46,Other,False
+ed711823-af3e-4ad9-abe9-538625251af8,204,Shoes,True
+662d378c-734f-413d-918f-f7cd82a41518,204,Shoes,True
+21e5a902-b477-4bd1-9bcc-fcbda0d0abf7,204,Not sure,False
+4c471b57-0825-4544-8bc3-6ec241c2baca,204,Shoes,False
+f448c9bd-dbe4-4274-855a-34de2e4a86fd,204,Shoes,False
+8743de52-ca70-43e5-8e3c-12a1834cb120,227,Shoes,False
+78a07855-5a8e-496f-a516-a69e3784bbf1,204,Hat,False
+9b61a6bd-1456-459e-a5f9-00c4c1989b94,227,Shoes,False
+164d4bdf-eebb-4281-a846-9adb3174fe1c,204,Hat,False
+5638d62d-50b2-4d40-be07-713ab0313a69,204,Shoes,False
+d73e9175-6c59-4142-839f-56529ab4f441,204,Hat,False
+49301a0e-b5a4-4ce5-831f-f6e538c8b3ad,204,Shoes,True
+8fe26978-c2a1-4934-9842-500ae34855a7,204,Hat,False
+a38daaf7-f838-4ad4-9048-6fba9c8f140d,204,Shoes,False
+6bdd35ce-9285-4580-8755-4c8f4bd9b724,204,Shoes,False
+286737f2-9be3-4ff3-8712-d0be75cfbebb,46,Not sure,True
+c557b459-1e9b-462e-b8fa-7926a2ede715,310,Not sure,False
+ff62e59f-c949-4f8e-8fca-798ab3e174c5,204,Hat,False
+2bce42e9-3d02-416b-9774-cf378cdfb708,204,Shoes,False
+981790c1-17b1-42c8-b446-aaa593c8f408,204,Shoes,False
+ce41d09a-154c-41e7-a382-99ba84dee49a,204,Shoes,True
+f8e2ef27-a780-48b0-92c7-43dd2b7fb861,204,Shoes,True
+5e3cd348-3f82-4b97-a7ba-25bedcdbbf7d,204,Shoes,False
+44ce6ce5-d4cd-41cd-8320-a6bec19600c2,204,Not sure,False
+f5ed50b6-79b3-4d9d-84a9-8010f5e1c581,204,Shoes,False
+bb1c6a76-4a1d-4734-8f07-4dfabaa40561,204,Hat,False
+b61bce32-66dc-466d-b726-594bf5c89e0f,310,Not sure,False
+a0207dce-3e5b-4ac1-92b9-59c6a31c516f,204,Shoes,False
+f804b775-13a3-4913-8006-5a1e61f7a005,227,Shoes,False
+60e150bb-707c-42b6-a527-4acb9a7071f5,204,Shoes,False
+48d77020-2f4f-4ee5-b824-fded1bd3e5b0,204,Shoes,False
+a5e4efe1-e068-4e88-abcc-ce7779c004ea,204,Not sure,False
+c09d1e27-97cf-4d81-b156-ab5226966875,204,Hat,False
+3e4c3ab9-8745-493f-acd7-756c12f4f0ca,204,Not sure,False
+36f8376d-99b9-4349-9a0a-9731897c15da,204,Hat,False
+c8c2307a-534a-4996-89a1-2615a7ec7534,204,Shoes,False
+43ad4c42-e869-47d3-947c-04d06b59519e,204,Hat,False
+20209905-0830-4a6d-a1cf-7382051f8f18,227,Shoes,False
+16e3b942-c1ca-42cc-8068-39f68e123de0,204,Shoes,True
+4471dd90-d9b2-4014-a001-1fe2dd006973,46,Other,False
+112c9f26-e053-4daf-9f4d-8c8a59c70da8,204,Shoes,True
+a6fc18cc-8c54-472d-b9ab-fcab7dd8e89a,204,Shoes,False
+dacac63f-c325-4efd-9d77-fe6592ec967f,204,Shoes,False
+82d149a0-7102-4382-886d-797eb011467b,204,Shoes,False
+1ec01c5a-1609-49ad-81ac-feee2f5e956d,309,Not sure,False
+8648344c-5acb-4f5d-93a1-7e89489489bf,204,Shoes,False
+b6af3b32-9086-4fb2-9002-8e291e967523,204,Shoes,False
+2329e4c9-1172-4379-94de-091621a56a40,204,Shoes,False
+6e69b257-4eaf-4785-95a9-f984ee195f20,204,Other,False
+15a64aac-f93a-4aee-9bca-24b94eccdfbe,204,Shoes,False
+669d3343-bda1-4a33-8f5c-3f20e2807a1f,204,Shoes,False
+c87b2c6b-8405-4d0c-81ae-58d46f034cb1,204,Hat,False
+b69b6ddf-7f97-4611-ae42-0dd7dfe3c12a,204,Shoes,True
+9fb6f6da-e937-458c-90e9-5a6265ae8b6a,204,Shoes,False
+648efd0f-909a-4d07-8ce1-f11a8dceb9cb,204,Shoes,False
+27c457f9-f479-4f2f-8bae-c83859ee2acf,204,Shoes,False
+e026aab9-818c-46c3-993e-b80a9128d361,204,Shoes,True
+5bafda7e-d269-49e4-b2bb-a7a769f061f5,204,Shoes,False
+32c9aaa7-b03d-4dde-aac4-d7182bcf6957,227,Shoes,True
+ba77f25a-ad04-42a2-8952-29cc5afa705d,204,Not sure,True
+d3db25f4-a328-487e-94e9-472bc6f02807,227,Shoes,False
+731b3d2c-5a40-499f-9057-2dc29edc3202,204,Shoes,True
+b7bdf1ef-81e9-46fa-9bc4-96b32a149904,204,Not sure,False
+c1803d88-5491-4278-91b6-e1f7d83c4ee6,204,Shoes,True
+16ac9e08-b2f1-47c9-93a3-eba709d0acf1,204,Shoes,True
+4c46c526-d2f7-454d-ae3b-ff1f7cd67276,204,Shoes,True
+a3b71c32-55e7-490a-a369-335880c52480,204,Not sure,False
+31ae3916-c352-45fe-9866-a8947fc74991,204,Hat,False
+2bfcb7b3-38ed-404c-97f0-d8a497f68ac3,310,Not sure,False
+711e0925-dba8-410c-9fac-80dc3c31908b,227,Shoes,False
+a85dc6d0-6427-4ca0-83ef-5f393c5a12a2,310,Not sure,False
+a8a64c6f-acf9-4610-963f-7691d04690a9,204,Shoes,True
+d44b95d4-ad70-4821-85d5-397f06d28df5,227,Shoes,False
+15120826-cc4c-44d4-8648-7f334bf5fd69,204,Shoes,False
+b597ff60-e6b9-4b02-aadf-d6a946b61358,204,Shoes,False
+e864fc5f-328f-4d17-91b4-d544bdddcbfc,204,Shoes,True
+2174d585-e8cf-43ce-bb61-de1567c74fd5,204,Shoes,False
+d43e0a20-0b01-49a7-a1d4-cb7422da1ae3,204,Shoes,True
+4be01935-1fff-4595-aac4-b0a0963b4706,204,Shoes,False
+d15fccfd-c0e3-4b22-9c8d-ad8a0ac80fd5,204,Shoes,True
+6c2f18d0-30ff-468c-a470-39c65abf4851,204,Hat,False
+b5b1359c-f143-4955-a523-25c240777b9b,204,Shoes,False
+edc4de7a-415c-422e-9668-e98fc52baea7,227,Shoes,False
+3f0be386-9a59-4aeb-93f6-dbe63e3a3002,204,Hat,False
+0589546c-f10e-471c-a34f-1a5feaa8ade6,204,Shoes,True
+35549eed-e356-46f3-b412-36829beb2980,310,Not sure,False
+729e0163-d97b-42b8-8860-67096fc6f791,204,Shoes,True
+cc6f256b-3d70-4a77-92f1-fe290cc57920,204,Shoes,True
+dea45504-c32e-42c8-a3cc-1f7e6518eb76,204,Shoes,True
+39386bf9-17e9-448b-994a-f487d527bedc,204,Shoes,True
+cfe35b59-afce-48aa-a7f8-0618aae955fd,204,Shoes,False
+9806ff5c-1930-4fb3-a2db-d1bd5a0a6e23,204,Shoes,False
+7f55b5d0-8594-4a64-a59a-e83f2a63c286,204,Shoes,True
+d0ccaaad-7e82-4834-ad38-5dc4440d7e6e,204,Shoes,False
+83cb8ec4-6b88-4501-99f2-b47511fe5b63,204,Shoes,True
+98e89103-64e3-41db-adc0-f83726f757d5,204,Shoes,False
+55e62577-999d-4aa5-9372-cdf4cd4623d0,204,Shoes,False
+6f16e53a-4a25-4c8e-9dbf-705c682b1f87,204,Shoes,False
+7b5181d5-253f-4936-9207-60e3368bf9e1,204,Hat,False
+143f9c1b-2037-4de1-95d2-1fb0e645c5a5,204,Shoes,True
+8fd82dbf-b3ad-4c47-9dbe-2b48570a0c32,204,Shoes,True
+ba5fc3be-db69-435c-903f-43461a504421,227,Shoes,False
+95d9e258-ef5b-4cfc-852a-c1f8308cf31f,310,Not sure,False
+230f2a65-e3ab-4be0-84cb-ee4fd3ce60b3,204,Shoes,False
+90a36044-7090-4bef-9159-6e2e3309234a,204,Shoes,False
+65b69c94-7b60-4fba-8bff-52b50da9eb40,204,Not sure,False
+e2609b4b-77c9-4c36-8417-246afde001ca,310,Not sure,False
+556817b5-b917-4502-a4c8-3deeff4684ab,204,Shoes,True
+3855ea22-5e7f-411f-b1fa-6db27a676c06,204,Shoes,True
+65507fb8-3456-4c15-b53e-d1b03bf71a59,204,Shoes,False
